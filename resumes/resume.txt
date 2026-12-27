@@ -1,0 +1,9 @@
+Name: Sample Candidate
+
+Skills:
+Python
+SQL
+AWS
+Docker
+FastAPI
+Machine Learning

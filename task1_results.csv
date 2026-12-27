@@ -1,0 +1,9 @@
+resume,expected,extracted,precision,recall,f1_score
+resume1.txt,"python, sql, aws, docker","python, sql, aws, docker",1.0,1.0,1.0
+resume2.txt,"java, sql, git, fastapi","sql, java, git, fastapi",1.0,1.0,1.0
+resume3.txt,"python, machine learning, data analysis","python, machine learning, data analysis",1.0,1.0,1.0
+resume4.txt,"aws, python, sql","python, sql, aws",1.0,1.0,1.0
+resume5.txt,"docker, java, communication","java, docker, communication",1.0,1.0,1.0
+resume6.txt,"python, git","python, git",1.0,1.0,1.0
+resume7.txt,"sql, machine learning, fastapi","sql, machine learning, fastapi",1.0,1.0,1.0
+resume8.txt,"data analysis, aws, docker, communication","aws, docker, data analysis, communication",1.0,1.0,1.0
